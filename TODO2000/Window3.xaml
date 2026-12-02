@@ -36,7 +36,7 @@
                 <DataGridTemplateColumn Header="Заблокирован">
                     <DataGridTemplateColumn.CellTemplate>
                         <DataTemplate>
-                            <CheckBox IsChecked="{Binding IsCompleted}" Tag="{Binding idToDoItems}"
+                            <CheckBox IsChecked="{Binding isblocked}" Tag="{Binding idUsers}"
                               Checked="CheckBox_Checked"
                               Unchecked="CheckBox_Unchecked"/>
                         </DataTemplate>
