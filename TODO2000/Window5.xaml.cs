@@ -82,13 +82,13 @@ namespace TODO2000
             {
 
 
-                string command = $"Update todoitems set isadmin = 1 where  idUsers = {id}";
+                string command = $"Update users set isadmin = 1 where  idUsers = {id}";
 
 
                 connection.Open();
                 MySqlCommand cmd = new MySqlCommand(command, connection);
                 int num = cmd.ExecuteNonQuery();
-                MessageBox.Show($"{num}");
+               
                 connection.Close();
             }
 
@@ -103,13 +103,13 @@ namespace TODO2000
             {
 
 
-                string command = $"Update todoitems set isadmin = 0 where  idUsers = {id}";
+                string command = $"Update users set isadmin = 0 where  idUsers = {id}";
 
 
                 connection.Open();
                 MySqlCommand cmd = new MySqlCommand(command, connection);
                 int num = cmd.ExecuteNonQuery();
-                MessageBox.Show($"{num}");
+               
                 connection.Close();
             }
         }
@@ -148,13 +148,13 @@ namespace TODO2000
             {
 
 
-                string command = $"Update todoitems set isblocked = 1 where  idUsers = {id}";
+                string command = $"Update users set isblocked = 1 where  idUsers = {id}";
 
 
                 connection.Open();
                 MySqlCommand cmd = new MySqlCommand(command, connection);
                 int num = cmd.ExecuteNonQuery();
-                MessageBox.Show($"{num}");
+               
                 connection.Close();
             }
         }
@@ -167,13 +167,13 @@ namespace TODO2000
             {
 
 
-                string command = $"Update todoitems set isblocked = 0 where  idUsers = {id}";
+                string command = $"Update users set isblocked = 0 where  idUsers = {id}";
 
 
                 connection.Open();
                 MySqlCommand cmd = new MySqlCommand(command, connection);
                 int num = cmd.ExecuteNonQuery();
-                MessageBox.Show($"{num}");
+               
                 connection.Close();
             }
         }

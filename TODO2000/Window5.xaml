@@ -10,6 +10,7 @@
     <Window.Background>
         <ImageBrush ImageSource="/загружено (1).jpg"/>
     </Window.Background>
+
     <Grid Margin="0,0,0,2">
         <DataGrid x:Name="dt" d:ItemsSource="{d:SampleData ItemCount=5}" Margin="42,98,104,104" Background="{x:Null}" SelectionChanged="DataGrid_SelectionChanged" AutoGenerateColumns="False" RowBackground="#00000000">
             <DataGrid.ColumnHeaderStyle>
@@ -30,14 +31,22 @@
                 <DataGridTextColumn Header="Ник"
                             Binding="{Binding Nickname}" />
                 <DataGridTextColumn Header="Пароль"
-                            Binding="{Binding Passw0r}" />
-
+                            Binding="{Binding Password}" />
+                <DataGridTemplateColumn Header="Админ">
+                    <DataGridTemplateColumn.CellTemplate>
+                        <DataTemplate>
+                            <CheckBox IsChecked="{Binding isadmin}" Tag="{Binding idUsers}"
+                             Checked="CheckBox"
+                             Unchecked="CheckBoxChanged1"/>
+                        </DataTemplate>
+                    </DataGridTemplateColumn.CellTemplate>
+                </DataGridTemplateColumn>
                 <DataGridTemplateColumn Header="Заблокирован">
                     <DataGridTemplateColumn.CellTemplate>
                         <DataTemplate>
-                            <CheckBox IsChecked="{Binding IsCompleted}" Tag="{Binding idToDoItems}"
-                              Checked="CheckBox"
-                              Unchecked="CheckBoxChanged1"/>
+                            <CheckBox IsChecked="{Binding isblocked}" Tag="{Binding idUsers}"
+                              Checked="CheckBox_Checked"
+                              Unchecked="CheckBox_Unchecked"/>
                         </DataTemplate>
                     </DataGridTemplateColumn.CellTemplate>
                 </DataGridTemplateColumn>
