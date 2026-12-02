@@ -73,47 +73,7 @@ namespace to_do_wpf
             public bool isblocked { get; set; }
         }
 
-        private void CheckBox(object sender, RoutedEventArgs e)
-        {
-
-            CheckBox cb = (CheckBox)sender;
-            int id = Convert.ToInt32(cb.Tag);
-            using (MySqlConnection connection = new MySqlConnection(ConnectionString))
-            {
-
-
-                string command = $"Update todoitems set isadmin = 1 where  idUsers = {id}";
-
-
-                connection.Open();
-                MySqlCommand cmd = new MySqlCommand(command, connection);
-                int num = cmd.ExecuteNonQuery();
-                MessageBox.Show($"{num}");
-                connection.Close();
-            }
-
-        }
-
-        private void CheckBoxChanged1(object sender, RoutedEventArgs e)
-        {
-
-            CheckBox cb = (CheckBox)sender;
-            int id = Convert.ToInt32(cb.Tag);
-            using (MySqlConnection connection = new MySqlConnection(ConnectionString))
-            {
-
-
-                string command = $"Update todoitems set isadmin = 0 where  idUsers = {id}";
-
-
-                connection.Open();
-                MySqlCommand cmd = new MySqlCommand(command, connection);
-                int num = cmd.ExecuteNonQuery();
-                MessageBox.Show($"{num}");
-                connection.Close();
-            }
-        }
-
+        
         private void Button_Click(object sender, RoutedEventArgs e)
         {
             DataRowView row = (DataRowView)dt.SelectedItem;
@@ -148,13 +108,13 @@ namespace to_do_wpf
             {
 
 
-                string command = $"Update todoitems set isblocked = 1 where  idUsers = {id}";
+                string command = $"Update users set isblocked = 1 where  idUsers = {id}";
 
 
                 connection.Open();
                 MySqlCommand cmd = new MySqlCommand(command, connection);
                 int num = cmd.ExecuteNonQuery();
-                MessageBox.Show($"{num}");
+             
                 connection.Close();
             }
         }
@@ -167,13 +127,13 @@ namespace to_do_wpf
             {
 
 
-                string command = $"Update todoitems set isblocked = 0 where  idUsers = {id}";
+                string command = $"Update users  set isblocked = 0 where  idUsers = {id}";
 
 
                 connection.Open();
                 MySqlCommand cmd = new MySqlCommand(command, connection);
                 int num = cmd.ExecuteNonQuery();
-                MessageBox.Show($"{num}");
+                
                 connection.Close();
             }
         }
