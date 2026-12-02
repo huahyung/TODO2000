@@ -34,17 +34,17 @@ namespace to_do_wpf
         {
             string a = name.Text;
             string c = pasww.Text;
-            bool b = checlk.IsChecked.Value;
+           
             bool d = checlk2.IsChecked.Value;
             
             using (MySqlConnection con = new MySqlConnection(ConnectionString))
             {
                 con.Open();
-                string command = $"Insert into users(nickname,password,isadmin,isblocked) values('{a}','{c}',{b},{d}) ";
+                string command = $"Insert into users(nickname,password,isadmin,isblocked) values('{a}','{c}',1,{d}) ";
                 MySqlCommand mySqlCommand = new MySqlCommand(command, con);
                 int num = mySqlCommand.ExecuteNonQuery();
                 MessageBox.Show("Запись добавлена");
-                Window1 window = new Window1();
+                Window3 window = new Window3();
                 window.UpdateGrid();
                 con.Close();
                 this.Close();

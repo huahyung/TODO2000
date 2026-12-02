@@ -12,8 +12,7 @@
     <Grid>
         <TextBox x:Name="name" HorizontalAlignment="Center" Margin="0,179,0,0" TextWrapping="Wrap" Text="Ник" VerticalAlignment="Top" Width="185" Height="22"/>
         <TextBox x:Name="pasww" HorizontalAlignment="Center" Margin="0,215,0,0" TextWrapping="Wrap" Text="Пароль" VerticalAlignment="Top" Width="185" Height="22"/>
-        <CheckBox x:Name="checlk" Content="Админ
-                  " HorizontalAlignment="Left" Margin="86,254,0,0" VerticalAlignment="Top"/>
+        
         <CheckBox x:Name="checlk2" Content="Заблокирован
           " HorizontalAlignment="Left" Margin="86,274,0,0" VerticalAlignment="Top"/>
 

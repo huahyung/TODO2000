@@ -31,7 +31,7 @@
                 <DataGridTextColumn Header="Пароль"
                             Binding="{Binding Passw0r}" />
 
-                <DataGridTemplateColumn Header="Выполнено">
+                <DataGridTemplateColumn Header="Заблокирован">
                     <DataGridTemplateColumn.CellTemplate>
                         <DataTemplate>
                             <CheckBox IsChecked="{Binding IsCompleted}" Tag="{Binding idToDoItems}"
@@ -40,8 +40,7 @@
                         </DataTemplate>
                     </DataGridTemplateColumn.CellTemplate>
                 </DataGridTemplateColumn>
-                <DataGridTextColumn Header="Время добавления"
-                        Binding="{Binding TimeCreated}" />
+
 
             </DataGrid.Columns>
         </DataGrid>
