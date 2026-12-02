@@ -48,7 +48,7 @@ namespace to_do_wpf
             using (MySqlConnection connection = new MySqlConnection(ConnectionString))
             {
 
-                string command = $"Select * from users where isadmin = 0 or isadmin is null";
+                string command = $"Select * from users where isadmin = 0";
 
 
                 connection.Open();
