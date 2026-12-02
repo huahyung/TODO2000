@@ -137,7 +137,8 @@ namespace to_do_wpf
 
         private void Button_Click_1(object sender, RoutedEventArgs e)
         {
-            
+            Window4 window = new Window4();
+            window.Show();
             UpdateGrid();
         }
         private void CheckBox_Checked(object sender, RoutedEventArgs e)

@@ -1,0 +1,23 @@
+﻿<Window x:Class="to_do_wpf.Window4"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:to_do_wpf"
+        mc:Ignorable="d"
+        Title="Добавить" Height="563" Width="358">
+    <Window.Background>
+        <ImageBrush ImageSource="/загружено (2).jpg"/>
+    </Window.Background>
+    <Grid>
+        <TextBox x:Name="name" HorizontalAlignment="Center" Margin="0,179,0,0" TextWrapping="Wrap" Text="Ник" VerticalAlignment="Top" Width="185" Height="22"/>
+        <TextBox x:Name="pasww" HorizontalAlignment="Center" Margin="0,215,0,0" TextWrapping="Wrap" Text="Пароль" VerticalAlignment="Top" Width="185" Height="22"/>
+        <CheckBox x:Name="checlk" Content="Админ
+                  " HorizontalAlignment="Left" Margin="86,254,0,0" VerticalAlignment="Top"/>
+        <CheckBox x:Name="checlk2" Content="Заблокирован
+          " HorizontalAlignment="Left" Margin="86,274,0,0" VerticalAlignment="Top"/>
+
+        <Button Content="Ок" HorizontalAlignment="Left" Margin="86,315,0,0" VerticalAlignment="Top" Width="62" Click="Button_Click"/>
+
+    </Grid>
+</Window>
