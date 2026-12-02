@@ -45,7 +45,9 @@ namespace to_do_wpf
             mySqlDataAdapter.Fill(dataTable);
             if (dataTable.Rows.Count > 0)
             {
-                sbyte? adm = (SByte)dataTable.Rows[0]["isadmin"] as sbyte?;
+                sbyte? adm = dataTable.Rows[0]["isadmin"] == DBNull.Value
+                ? null
+                : (sbyte)dataTable.Rows[0]["isadmin"];
                 switch (adm) {
                     case 1:
                         
