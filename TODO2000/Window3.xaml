@@ -29,14 +29,14 @@
                 <DataGridTextColumn Header="Ник"
                             Binding="{Binding Nickname}" />
                 <DataGridTextColumn Header="Пароль"
-                            Binding="{Binding Passw0r}" />
+                            Binding="{Binding Password}" />
 
                 <DataGridTemplateColumn Header="Заблокирован">
                     <DataGridTemplateColumn.CellTemplate>
                         <DataTemplate>
                             <CheckBox IsChecked="{Binding IsCompleted}" Tag="{Binding idToDoItems}"
-                              Checked="CheckBox"
-                              Unchecked="CheckBoxChanged1"/>
+                              Checked="CheckBox_Checked"
+                              Unchecked="CheckBox_Unchecked"/>
                         </DataTemplate>
                     </DataGridTemplateColumn.CellTemplate>
                 </DataGridTemplateColumn>
