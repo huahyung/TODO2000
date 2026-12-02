@@ -47,11 +47,12 @@ namespace to_do_wpf
                 SByte adm = (SByte)dataTable.Rows[0]["isadmin"];
                 switch (adm) {
                     case 1:
-                     
+                        
                         this.Hide();
                         break;
                     case 0:
-                      
+                        Window1 window1 = new Window1();
+                        window1.Show();
                         this.Hide();
                         break;
                 }
