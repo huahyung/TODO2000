@@ -9,6 +9,8 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="загружено %281%29.jpg" />
+    <None Remove="загружено %282%29.jpg" />
     <None Remove="загружено %283%29.jpg" />
     <None Remove="鍋 %28%40nao12wata07%29 on X.jpg" />
   </ItemGroup>
@@ -18,6 +20,8 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Resource Include="загружено (1).jpg" />
+    <Resource Include="загружено (2).jpg" />
     <Resource Include="загружено (3).jpg" />
     <Resource Include="鍋 (@nao12wata07) on X.jpg" />
   </ItemGroup>
