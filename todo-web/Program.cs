@@ -116,6 +116,44 @@ app.MapPost("/login", (LoginRequest user) =>
     return Results.Ok(new { token });
 });
 
+app.MapGet("/notes", (HttpContext context) =>
+{
+    string token = context.Request.Headers.Authorization
+        .ToString().Replace("Bearer ", "");
+
+    if (!tokens.ContainsKey(token))
+        return Results.Unauthorized();
+
+    int id = tokens[token];
+
+    using var con = new MySqlConnection(connection);
+    con.Open();
+
+    string sql = """
+        SELECT title, iscompleted, timecreated
+        FROM todoitems
+        WHERE idUsers = @id
+        """;
+
+    using var cmd = new MySqlCommand(sql, con);
+    cmd.Parameters.AddWithValue("@id", id);
+
+    using var reader = cmd.ExecuteReader();
+
+    var notes = new List<object>();
+
+    while (reader.Read())
+    {
+        notes.Add(new
+        {
+            title = reader["title"].ToString(),
+            iscompleted = Convert.ToInt32(reader["iscompleted"]),
+            date = Convert.ToDateTime(reader["timecreated"]).ToString("dd.MM.yyyy")
+        });
+    }
+
+    return Results.Ok(notes);
+});
 
 
 app.Run();
