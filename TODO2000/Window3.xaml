@@ -31,7 +31,7 @@
                 <DataGridTextColumn Header="Пароль"
                             Binding="{Binding Password}" />
                 <DataGridTextColumn Header="Токенверсия"
-                            Binding="{Binding TokenVers}" />
+                  Binding="{Binding TokenVers}" />
 
                 <DataGridTemplateColumn Header="Заблокирован">
                     <DataGridTemplateColumn.CellTemplate>
@@ -42,7 +42,7 @@
                         </DataTemplate>
                     </DataGridTemplateColumn.CellTemplate>
                 </DataGridTemplateColumn>
-
+               
 
             </DataGrid.Columns>
         </DataGrid>
