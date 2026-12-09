@@ -139,7 +139,8 @@ namespace to_do_wpf
 
         private void Button_Click_1(object sender, RoutedEventArgs e)
         {
-            
+            Window2 window2 = new Window2();
+            window2.ShowDialog();
             UpdateGrid();
         }
     }
