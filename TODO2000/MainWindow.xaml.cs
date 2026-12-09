@@ -11,7 +11,6 @@ using System.Windows.Shapes;
 using System.Net;
 using MySql.Data.MySqlClient;
 using System.Data;
-using TODO2000;
 namespace to_do_wpf
 {
     /// <summary>
@@ -45,12 +44,15 @@ namespace to_do_wpf
             mySqlDataAdapter.Fill(dataTable);
             if (dataTable.Rows.Count > 0)
             {
-                sbyte? adm = dataTable.Rows[0]["isadmin"] == DBNull.Value
-                ? null
-                : (sbyte)dataTable.Rows[0]["isadmin"];
+                SByte adm = (SByte)dataTable.Rows[0]["isadmin"];
                 switch (adm) {
                     case 1:
+
+                        Window3 window3 = new Window3();
+                        window3.Show();
+
                         
+
                         this.Hide();
                         break;
                     case 0:
@@ -58,12 +60,6 @@ namespace to_do_wpf
                         window1.Show();
                         this.Hide();
                         break;
-                    case null:
-                        Window5 window5 = new Window5();
-                        window5.Show();
-                        this.Hide();
-                        break;
-
                 }
             }
 
