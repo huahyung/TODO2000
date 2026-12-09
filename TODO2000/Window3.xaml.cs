@@ -48,7 +48,7 @@ namespace to_do_wpf
             using (MySqlConnection connection = new MySqlConnection(ConnectionString))
             {
 
-                string command = $"Select * from todoitems";
+                string command = $"Select * from users where isadmin = 0";
 
 
                 connection.Open();
@@ -74,6 +74,7 @@ namespace to_do_wpf
         }
 
         
+
         private void Button_Click(object sender, RoutedEventArgs e)
         {
             DataRowView row = (DataRowView)dt.SelectedItem;
@@ -83,7 +84,7 @@ namespace to_do_wpf
             {
 
 
-                string command = $"DELETE FROM users WHERE idusers = {id};";
+                string command = $"DELETE FROM users WHERE idUsers = {id};";
 
 
                 connection.Open();
@@ -97,7 +98,8 @@ namespace to_do_wpf
 
         private void Button_Click_1(object sender, RoutedEventArgs e)
         {
-            
+            Window4 window = new Window4();
+            window.Show();
             UpdateGrid();
         }
         private void CheckBox_Checked(object sender, RoutedEventArgs e)
@@ -114,7 +116,7 @@ namespace to_do_wpf
                 connection.Open();
                 MySqlCommand cmd = new MySqlCommand(command, connection);
                 int num = cmd.ExecuteNonQuery();
-             
+               
                 connection.Close();
             }
         }
@@ -127,13 +129,13 @@ namespace to_do_wpf
             {
 
 
-                string command = $"Update users  set isblocked = 0 where  idUsers = {id}";
+                string command = $"Update users set isblocked = 0 where  idUsers = {id}";
 
 
                 connection.Open();
                 MySqlCommand cmd = new MySqlCommand(command, connection);
                 int num = cmd.ExecuteNonQuery();
-                
+               
                 connection.Close();
             }
         }
