@@ -7,7 +7,7 @@
         mc:Ignorable="d"
         Title="Авторизация" Height="340" Width="465">
     <Window.Background>
-        <ImageBrush ImageSource="/鍋 (@nao12wata07) on X.jpg"/>
+        <ImageBrush ImageSource="/загружено (3).jpg"/>
     </Window.Background>
     <Grid>
         <TextBox  x:Name="log" HorizontalAlignment="Center" Margin="0,106,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="109" Foreground="#FF270202" SelectionBrush="#FF0C3151" SelectionTextBrush="#FF290D0D" Background="#FF6788A2" BorderBrush="{x:Null}" FontFamily="Segoe Script" FontSize="14"/>
