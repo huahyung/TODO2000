@@ -25,6 +25,7 @@ app.MapGet("/", () => Results.Content("""
 
     <p id="message"></p>
     <div id="notes"></div>
+    <div id="buttons"></div>
 
 <script>
 async function login() {
@@ -83,6 +84,7 @@ async function loadNotes() {
         block.append(div);
     });
 }
+
 
 if (sessionStorage.getItem('token')) loadNotes();
 </script>
